@@ -1,0 +1,9 @@
+pi = 3.14
+R1 = float(input("R1: "))
+R2 = float(input("R2: "))
+S1 = pi * R1 ** 2
+S2 = pi * R2 ** 2
+S3 = S1 - S2
+print(f"S1 = {S1:.2f}")
+print(f"S2 = {S2:.2f}")
+print(f"S3 = {S3:.2f}")
